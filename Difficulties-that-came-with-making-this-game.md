@@ -1,0 +1,1 @@
+As it was our first game in python, we had to do a lot of research on how to get some of the codes working, for example what code to put in to create the sounds in the game and how to put the files into the visual studio.
