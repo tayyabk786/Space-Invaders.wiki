@@ -8,3 +8,5 @@
 7. scoreboard at top of screen
 8. game over screen
 9. screen when complete level to move onto next
+10. On the next level the spaceships move faster so it gets harder
+11. When the aliens spaceship is hit, it make a explosion noise
