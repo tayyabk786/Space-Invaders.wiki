@@ -1,1 +1,1 @@
-A spaceship which is in space with aliens trying to attack it, and it needs to defend its self.
+The backstory of this game is that, there is a spaceship in a space which has to defend it self from getting hit with aliens. The spaceship has guns to defend it self from the aliens and stopping them get close and hitting the spaceship. If the spaceship is hit by aliens then the game will be over and the game will have to restart from level 1.
